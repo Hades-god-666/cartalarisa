@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Para Larisa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<div class="hero">
+    <div class="bg"></div>
+    <div class="vignette"></div>
+
+    <div class="center">
+        <h1 class="title fade-in">Para Larisa</h1>
+        <p class="lead fade-in-slow">Haz click en el círculo… quiero decirte algo.</p>
+
+        <button class="btn" id="openBtn">✦ Abrir Carta ✦</button>
+
+        <div class="card-panel" id="card">
+            
+            <div class="letter" id="letter">
+                <p class="p-anim">Larisa,</p>
+
+                <p class="p-anim">Desde hace tiempo, guardo en silencio algo que late más fuerte cada vez que pienso en ti.  
+                Hay una oscuridad dulce en tu forma de existir… una energía que me atrae sin remedio, como un eclipse que no puedo dejar de mirar.</p>
+
+                <p class="p-anim">Quiero conocer cada rincón de tu misterio, cada locura que escondes detrás de tu mirada.  
+                Y si me lo permites… amaría cada una de ellas.</p>
+
+                <p class="p-anim">No busco iluminar lo que eres.  
+                Busco caminar contigo en la penumbra, donde las almas que sienten demasiado encuentran refugio.</p>
+
+                <p class="p-anim">Si algún día deseas compartir tu sombra y tu luz conmigo… aquí estoy.</p>
+
+                <p class="p-anim signature">— César</p>
+            </div>
+
+            <div class="gallery fade-in-slow">
+                <img src="img/foto1.jpeg">
+                <img src="img/foto2.jpeg">
+                <img src="img/foto3.jpeg">
+            </div>
+
+            <div class="player fade-in-slow">
+                <button id="playBtn" class="play-btn">▶ Reproducir Canción</button>
+                <div class="song-info">
+                    <span id="currentTitle">Lovesong — The Cure</span>
+                </div>
+            </div>
+
+            <audio id="audio"></audio>
+        </div>
+    </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

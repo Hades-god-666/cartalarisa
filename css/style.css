@@ -1,0 +1,180 @@
+:root{
+    --vino:#6b002b;
+    --rojo:#a1053f;
+    --bg:#09070a;
+    --text:#e6dfe8;
+}
+
+*{ box-sizing:border-box; }
+
+body{
+    margin:0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Crimson Text", serif;
+}
+
+.hero{
+    min-height:100vh;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.bg{
+    position:absolute;
+    inset:0;
+    background-image:url('../img/fondo.jpg');
+    background-size:cover;
+    background-position:center;
+    filter:brightness(.3) contrast(.8) saturate(.6);
+    z-index:-2;
+}
+
+.vignette{
+    position:absolute;
+    inset:0;
+    background: radial-gradient(circle, transparent 50%, black 120%);
+    opacity:.8;
+    z-index:-1;
+}
+
+.center{
+    max-width:900px;
+    width:100%;
+    text-align:center;
+}
+
+.title{
+    font-family:"Cinzel", serif;
+    font-size:42px;
+    letter-spacing:2px;
+    color:white;
+    text-shadow:0 0 20px var(--rojo);
+}
+
+.lead{
+    opacity:.9;
+    margin-top:-10px;
+    margin-bottom:20px;
+}
+
+.btn{
+    padding:12px 28px;
+    border:1px solid var(--rojo);
+    background:transparent;
+    color:white;
+    cursor:pointer;
+    border-radius:50px;
+    transition:.3s ease;
+    font-size:18px;
+}
+
+.btn:hover{
+    background:var(--vino);
+    transform:scale(1.05);
+}
+
+.card-panel{
+    margin-top:30px;
+    display:none;
+    background:rgba(0,0,0,.45);
+    border:1px solid rgba(255,255,255,.09);
+    border-radius:12px;
+    padding:24px;
+    backdrop-filter: blur(8px);
+    animation: fadeIn 1.2s ease forwards;
+}
+
+.letter{
+    text-align:left;
+    font-size:20px;
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+.gallery{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(100px,1fr));
+    gap:10px;
+}
+
+.gallery img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:8px;
+    filter:grayscale(40%);
+    transition:.3s;
+}
+
+.gallery img:hover{
+    filter:grayscale(0%) brightness(1.1);
+}
+
+.player{
+    margin-top:20px;
+    display:flex;
+    gap:12px;
+    justify-content:center;
+    align-items:center;
+}
+
+.play-btn{
+    padding:10px 16px;
+    background:transparent;
+    border-radius:8px;
+    border:1px solid var(--rojo);
+    color:white;
+    cursor:pointer;
+}
+
+.play-btn:hover{
+    background:var(--vino);
+}
+
+.signature{
+    margin-top:20px;
+    text-align:right;
+    font-style:italic;
+    color:var(--rojo);
+}
+
+/* Animaciones */
+.fade-in{
+    animation:fadeIn 1.5s ease forwards;
+}
+
+.fade-in-slow{
+    opacity:0;
+    animation:fadeIn 3s ease forwards;
+}
+
+.p-anim{
+    opacity:0;
+    animation:fadeText 2.4s ease forwards;
+    animation-delay:1s;
+}
+
+@keyframes fadeText{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+/* Responsive */
+@media (max-width:600px){
+    .title{
+        font-size:32px;
+    }
+    .letter{
+        font-size:18px;
+    }
+}
